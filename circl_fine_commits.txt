@@ -1,0 +1,7 @@
+# Filtered PRs for cloudflare/circl
+# Generated: Wed 14 Jan 2026 11:33:14 AM EAT
+# Cutoff Date: 12/1/2022
+# Filters: Min files=5, Min additions=50, Require tests=true
+
+PR#     BASE_COMMIT  MERGED       FILES    +LINES -LINES TITLE
+------------------------------------------------------------------------------------

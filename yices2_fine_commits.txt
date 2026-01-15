@@ -1,0 +1,7 @@
+# Filtered PRs for SRI-CSL/yices2
+# Generated: Wed 14 Jan 2026 12:53:50 PM EAT
+# Cutoff Date: 12/31/2019
+# Filters: Min files=5, Min additions=50, Require tests=true
+
+PR#     BASE_COMMIT  MERGED       FILES    +LINES -LINES TITLE
+------------------------------------------------------------------------------------

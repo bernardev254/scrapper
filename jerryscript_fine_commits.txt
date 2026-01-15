@@ -1,0 +1,7 @@
+# Filtered PRs for jerryscript-project/jerryscript
+# Generated: Wed 14 Jan 2026 11:39:32 AM EAT
+# Cutoff Date: 9/1/2022
+# Filters: Min files=5, Min additions=50, Require tests=true
+
+PR#     BASE_COMMIT  MERGED       FILES    +LINES -LINES TITLE
+------------------------------------------------------------------------------------

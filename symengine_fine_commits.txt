@@ -1,0 +1,11 @@
+# Filtered PRs for symengine/symengine
+# Generated: Wed 14 Jan 2026 11:52:04 AM EAT
+# Cutoff Date: 12/31/2019
+# Filters: Min files=5, Min additions=50, Require tests=true
+
+PR#     BASE_COMMIT  MERGED       FILES    +LINES -LINES TITLE
+------------------------------------------------------------------------------------
+#1789   1a3c2fbfea   2021-05-15   9        +52    -47    fix compiler warnings
+
+------------------------------------------------------------------------------------
+# Summary: 1 PRs matching filters out of 1214 total

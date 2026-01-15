@@ -1,0 +1,89 @@
+# Filtered PRs for seaweedfs/seaweedfs
+# Generated: Thu Jan 15 08:58:39 AM EAT 2026
+# Cutoff Date: 6/1/2024
+# Filters: Min files=3, Min additions=20, Require tests=true
+
+PR#     BASE_COMMIT  MERGED       FILES    +LINES -LINES TITLE
+------------------------------------------------------------------------------------
+#7916   7a18c3a16f   2025-12-31   3        +405   -13    filer.meta.backup: add -excludePaths fla
+#7885   c260e6a22e   2025-12-26   3        +25    -15    grpc: reduce client idle pings to avoid 
+#7881   225e3d0302   2025-12-26   9        +84    -14    Fix issue #7880: Tasks use Volume IDs in
+#7877   2f6aa98221   2025-12-25   21       +240   -853   Refactor S3 integration tests to use wee
+#7871   7f611f5d3a   2025-12-25   7        +1272  -31    Fix: Support object tagging in versioned
+#7858   8d75290601   2025-12-23   3        +521   -21    fix: use path to handle urls in weed adm
+#7849   a898160e39   2025-12-23   4        +51    -51    chore(deps): bump golang.org/x/net from 
+#7847   aaa6de7712   2025-12-23   4        +45    -45    chore(deps): bump golang.org/x/crypto fr
+#7827   5b86d33c3c   2025-12-20   4        +103   -18    s3api: fix bucket-root listing w/ delimi
+#7819   134fd6a1ae   2025-12-19   7        +621   -67    Add cluster.raft.leader.transfer command
+#7816   bccef78082   2025-12-19   8        +56    -22    Add consistent -debug and -debug.port fl
+#7814   414cda4215   2025-12-19   8        +794   -55    fix: reduce N+1 queries in S3 versioned 
+#7813   6a1b9ce8cd   2025-12-18   6        +887   -341   fix: S3 versioning memory leak in ListOb
+#7790   697b56003d   2025-12-16   13       +992   -36    s3: fix remote object not caching
+#7771   187ef65e8f   2025-12-15   10       +1465  -18    s3: fix PutObject ETag format for multi-
+#7770   44beb42eb9   2025-12-16   11       +321   -36    filer: improve FoundationDB performance 
+#7764   b53e50485f   2025-12-16   4        +72    -76    chore(deps): bump golang.org/x/image fro
+#7755   60649460b2   2025-12-15   3        +299   -0     fix: sync EC volume files before copying
+#7749   8bdc4390a0   2025-12-15   4        +164   -18    fix(ec.decode): purge EC shards when vol
+#7736   f77e6ed2d4   2025-12-14   3        +53    -6     fix: CORS wildcard subdomain matching ca
+#7735   f70cd05404   2025-12-14   8        +767   -41    fix: admin UI bucket deletion with filer
+#7725   50efda9cc5   2025-12-12   10       +298   -31    Reduce memory allocations in hot paths
+#7676   cea12ba3c4   2025-12-09   44       +83    -58    fix: add missing backslash for volume ex
+#7588   caca3bf427   2025-12-01   3        +122   -15    Fix #7575: Correct interface check for f
+#7579   36dd59560b   2025-12-01   4        +38    -76    chore(deps): bump github.com/shirou/gops
+#7526   e5d12d926b   2025-11-25   75       +5633  -4599  HDFS: Java client replication configurat
+#7525   a77dfb1ddd   2025-11-22   3        +112   -2     add build info metrics
+#7520   c1b8d4bf0d   2025-11-21   5        +696   -6     test read write by s3fs and PyArrow nati
+#7517   6281e62d7f   2025-11-20   4        +110   -16    S3: S3 Object Retention API to include X
+#7512   7dce429e61   2025-11-20   13       +2585  -10    chore(deps): bump org.apache.hadoop:hado
+#7497   93dd5d49c4   2025-11-18   4        +28    -28    chore(deps): bump golang.org/x/image fro
+#7485   76f1a23fec   2025-11-26   34       +350   -137   Add error list each entry func
+#7459   735516cf0a   2025-11-10   4        +59    -59    chore(deps): bump golang.org/x/sys from 
+#7457   ca8e7739be   2025-11-10   4        +51    -51    chore(deps): bump github.com/shirou/gops
+#7448   d8dd3e4c53   2025-11-11   3        +437   -147   Rework parameters passing for functions 
+#7434   a154ef9a0f   2025-11-04   14       +452   -33    S3: prevent deleting buckets with object
+#7414   5810aba763   2025-10-31   3        +20    -15    Fix IPv6 host header formatting to match
+#7403   eaecd8328b   2025-10-30   3        +223   -33    * Fix s3 auth with proxy request
+#7396   decfb07eea   2025-10-28   15       +564   -296   Erasure Coding: Ec refactoring
+#7349   3e8cc5a906   2025-10-21   4        +328   -4     create new volumes on less occupied disk
+#7347   5bec9e4114   2025-10-21   4        +30    -30    chore(deps): bump golang.org/x/crypto fr
+#7339   8d63a9cf5f   2025-10-18   28       +24    -187   Clean up logs and deprecated functions
+#7329   52419c513b   2025-10-18   75       +7672  -2511  Fixes for kafka gateway
+#7277   ed023f4a7d   2025-10-29   3        +95    -0     s3: fix if-match error
+#7255   273720ffc6   2025-09-19   3        +156   -6     master: Fix raft url
+#7154   50530e2553   2025-08-23   6        +1155  -0     S3 API: conditional read and write
+#7152   34773c8e13   2025-08-23   39       +5420  -250   S3 API: Add integration with KMS provide
+#7100   b01b5e0f34   2025-08-06   3        +125   -20    fix signature hashing for iam
+#7067   0975968e71   2025-08-01   3        +194   -57    S3: fix list buckets handler
+#7032   dd464cd339   2025-07-23   3        +44    -41    change priority of admin credentials fro
+#7030   d5085cd1f7   2025-07-23   3        +153   -20    S3 API: simpler way to start s3 with cre
+#7000   0e4d803896   2025-07-20   19       +966   -231   test versioning also
+#6999   26403e8a0d   2025-07-19   6        +179   -152   refactor
+#6997   c6a22ce43a   2025-07-19   19       +780   -250   Test object lock and retention
+#6992   215c5de579   2025-07-16   11       +2301  -0     Add more fuse tests
+#6990   64c5dde2f3   2025-07-16   9        +458   -2     S3 Object Lock: ensure x-amz-bucket-obje
+#6989   4b040e8a87   2025-07-15   4        +501   -923   rewrite, simplify, avoid unused function
+#6965   74f4e9ba5a   2025-07-15   9        +1238  -40    [Notifications] Improving webhook notifi
+#6958   a9e1f00673   2025-07-11   44       +8345  -1205  Admin UI: Add message queue to admin UI
+#6928   e5adc3872a   2025-07-01   44       +13095 -14    Add initial version of admin component, 
+#6890   da728750be   2025-06-20   5        +216   -151   ydb filer improvements
+#6851   b27ba8e984   2025-06-23   4        +44    -25    chore(deps): bump github.com/parquet-go/
+#6808   5182d46e22   2025-05-22   53       +143   -123   added context to filer_client method cal
+#6669   528702d30b   2025-03-30   25       +896   -14    Tarantool filer store
+#6600   14cb8a24c6   2025-03-10   43       +1047  -1585  Accumulated changes for message queue
+#6525   e8d8bfcccc   2025-02-07   7        +208   -8     add s3 signature tests and prepare imple
+#6487   33ba88df9c   2025-01-29   3        +51    -10    `ec.encode`: Display a warning on EC bal
+#6463   b2f56d9add   2025-01-21   57       +3814  -1574  Add message queue agent
+#6347   6320036c56   2024-12-12   3        +76    -5     Limit EC re-balancing for `ec.encode` to
+#6339   ff1392f7f4   2024-12-11   6        +156   -136   Unify the re-balancing logic for `ec.enc
+#6319   edef485333   2024-12-05   3        +189   -187   Share common parameters for EC re-balanc
+#6317   351efa134d   2024-12-04   3        +57    -35    Account for replication placement settin
+#6316   b65eb2ec45   2024-12-04   4        +36    -29    Account for replication placement settin
+#6303   9a741a61b1   2024-12-02   3        +103   -28    Resolve replica placement for EC volumes
+#6258   2caa0e3741   2024-11-19   11       +35    -31    Unify usage of shell.EcNode.dc as DataCe
+#6254   7b3c0e937f   2024-11-19   5        +141   -58    Introduce logic to resolve volume replic
+#6241   8ebbf37e8e   2024-11-15   4        +123   -134   Fix/parse upload filename
+#6009   151f2ff7a9   2024-09-12   4        +61    -2     Feature limit caching to prescribed numb
+#5726   0fdf7eca48   2024-07-01   18       +84    -84    refactor all methods strings to const
+
+------------------------------------------------------------------------------------
+# Summary: 79 PRs matching filters out of 3377 total

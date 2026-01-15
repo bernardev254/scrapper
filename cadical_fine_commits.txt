@@ -1,0 +1,10 @@
+# Filtered PRs for arminbiere/cadical
+# Generated: Wed 14 Jan 2026 11:28:43 AM EAT
+# Cutoff Date: 10/1/2019
+# Filters: Min files=5, Min additions=50, Require tests=true
+
+PR#     BASE_COMMIT  MERGED       FILES    +LINES -LINES TITLE
+------------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------------
+# Summary: 0 PRs matching filters out of 13 total
